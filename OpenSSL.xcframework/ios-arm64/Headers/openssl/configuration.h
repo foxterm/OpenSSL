@@ -95,9 +95,6 @@ extern "C" {
 # ifndef OPENSSL_NO_DEMOS
 #  define OPENSSL_NO_DEMOS
 # endif
-# ifndef OPENSSL_NO_DGRAM
-#  define OPENSSL_NO_DGRAM
-# endif
 # ifndef OPENSSL_NO_DSO
 #  define OPENSSL_NO_DSO
 # endif
@@ -191,12 +188,6 @@ extern "C" {
 # ifndef OPENSSL_NO_PSK
 #  define OPENSSL_NO_PSK
 # endif
-# ifndef OPENSSL_NO_QLOG
-#  define OPENSSL_NO_QLOG
-# endif
-# ifndef OPENSSL_NO_QUIC
-#  define OPENSSL_NO_QUIC
-# endif
 # ifndef OPENSSL_NO_RC2
 #  define OPENSSL_NO_RC2
 # endif
@@ -268,9 +259,6 @@ extern "C" {
 # endif
 # ifndef OPENSSL_NO_UNIT_TESTS
 #  define OPENSSL_NO_UNIT_TESTS
-# endif
-# ifndef OPENSSL_NO_UNSTABLE_QLOG
-#  define OPENSSL_NO_UNSTABLE_QLOG
 # endif
 # ifndef OPENSSL_NO_UPLINK
 #  define OPENSSL_NO_UPLINK
